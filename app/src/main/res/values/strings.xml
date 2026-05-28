@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Shop Balance Ledger</string>
+    <string name="search_add_title">Register / Search Customer</string>
+    <string name="customer_name_hint">Customer Name</string>
+    <string name="customer_mobile_hint">10-Digit Mobile Number</string>
+    <string name="btn_search_register">Search / Register</string>
+    <string name="export_excel_button">Export to Excel (CSV)</string>
+    <string name="total_customers_lbl">Total Customers</string>
+    <string name="total_balance_lbl">Ledger Outstanding</string>
+    <string name="search_existing_hint">Type customer name or mobile to filter list...</string>
+    <string name="no_customers_yet">No registered customers. Register a new customer above!</string>
+    <string name="customer_record_title">Customer Ledger Record</string>
+    <string name="customer_info_section">Customer Information</string>
+    <string name="lbl_mobile">Mobile: </string>
+    <string name="lbl_current_balance">Current Balance</string>
+    <string name="amount_to_transact_hint">Amount (e.g. 500)</string>
+    <string name="btn_add_money">Add Money (Credit)</string>
+    <string name="btn_subtract_money">Subtract Money (Debit)</string>
+    <string name="lbl_transaction_history">All Ledger Transactions</string>
+    <string name="no_transactions_yet">No recent ledger transactions recorded.</string>
+    <string name="msg_invalid_input">Please fill Name and Mobile correctly!</string>
+    <string name="msg_invalid_amount">Please enter a valid amount greater than zero!</string>
+    <string name="msg_storage_permission_denied">Storage permission denied. Cannot export CSV.</string>
+</resources>

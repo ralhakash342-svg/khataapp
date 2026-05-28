@@ -1,0 +1,6 @@
+{
+  "name": "Shop Balance Ledger",
+  "description": "A digital ledger application for local shopkeepers to manage customer balances, record transactions, and export records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

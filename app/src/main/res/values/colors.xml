@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#6750A4</color>
+    <color name="colorPrimaryDark">#21005D</color>
+    <color name="colorSecondary">#001D36</color>
+    <color name="colorSummaryBackground">#D3E4FF</color>
+    <color name="colorAccent">#6750A4</color>
+    <color name="colorCredit">#388E3C</color>
+    <color name="colorCreditLight">#D1E1FF</color>
+    <color name="colorDebit">#B3261E</color>
+    <color name="colorDebitLight">#F9DEDC</color>
+    <color name="colorBackground">#FDFBFF</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorBorder">#CAC4D0</color>
+    <color name="colorTextDark">#1D1B20</color>
+    <color name="colorTextLight">#49454F</color>
+    <color name="colorDivider">#E0E2EC</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>
